@@ -1,0 +1,44 @@
+{
+  "Bug_id": "1",
+  "Priority": "High",
+  "Summary": "Form is submitted with an invalid Date of Birth",
+  "Preconditions": "User is on the page with the form",
+  "Steps to reproduce": {
+    "1": "Open the page with the form",
+    "2": "Enter a valid value in the Name field",
+    "3": "Enter an invalid Date of Birth",
+    "4": "Click the Submit button"
+  },
+  "Actual result": "The form is submitted successfully despite the invalid Date of Birth",
+  "Expected result": "The form should not be submitted and a validation error message should be displayed for the Date of Birth field"
+},
+
+{
+  "Bug_id": "2",
+  "Priority": "Medium",
+  "Summary": "Form is submitted when the Name field is empty",
+  "Preconditions": "User is on the page with the form",
+  "Steps to reproduce": {
+    "1": "Open the page with the form",
+    "2": "Leave the Name field empty",
+    "3": "Enter a valid Date of Birth",
+    "4": "Click the Submit button"
+  },
+  "Actual result": "The form is submitted successfully with an empty Name field",
+  "Expected result": "The form should not be submitted and a validation error message should be displayed for the Name field"
+},
+
+{
+  "Bug_id": "3",
+  "Priority": "High",
+  "Summary": "No validation message is shown for underage Date of Birth",
+  "Preconditions": "User is on the page with the form",
+  "Steps to reproduce": {
+    "1": "Open the page with the form",
+    "2": "Enter a valid value in the Name field",
+    "3": "Enter a Date of Birth indicating age under 18",
+    "4": "Click the Submit button"
+  },
+  "Actual result": "The form is submitted or no validation message is displayed for an underage user",
+  "Expected result": "The form should not be submitted and an error message should be displayed indicating that users under 18 are not allowed"
+}
