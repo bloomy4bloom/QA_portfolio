@@ -1,0 +1,37 @@
+{
+	"TestCase_id":"1",
+	"Title":"Total price should relected to the product quantity",
+	"Steps":
+	{
+	"1":"Go to any category",
+	"2":"Add any item t the cart",
+	"3":"Go to the cart",
+	"4":"Change quantity of the product",
+	"5":"Go to the payment page"
+	},
+	"Expected result":"Total price should reflect to the quantity of the product"
+	},
+
+    {
+  "TestCase_id": "2",
+  "Title": "User should not be able to submit the form with empty required fields",
+  "Steps": {
+    "1": "Open the page with the form",
+    "2": "Leave the Name field empty",
+    "3": "Leave the Date of Birth field empty",
+    "4": "Click the Submit button"
+  },
+  "Expected result": "The form is not submitted and validation error messages are displayed for the Name and Date of Birth fields"
+}, 
+
+{
+  "TestCase_id": "3",
+  "Title": "User should not be able to submit the form with an invalid Date of Birth",
+  "Steps": {
+    "1": "Open the page with the form",
+    "2": "Enter a valid value in the Name field",
+    "3": "Enter an invalid Date of Birth",
+    "4": "Click the Submit button"
+  },
+  "Expected result": "The form is not submitted and a validation error message is displayed for the Date of Birth field"
+}
